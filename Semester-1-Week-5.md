@@ -7,5 +7,5 @@
   * nios 2 doesn't save all registers on stackPC, in memory
 
 * need to fake out previous information and run history
-* 
+* ipending is for differentiating between software and hardware interrupts
 
