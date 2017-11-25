@@ -20,11 +20,14 @@ Avoid use of asm( ) directives in C code
 *This surrenders control to the C compiler and it may interact with other registers you don't explicitly list in your command or do it in ways you don't know/want
 * makes compiler generate code/stuff
 
-* Our current save and restore context methods with embedded asm may be redundant
+* Our current save and restore context methods with embedded asm may be redundant, as the supervisor updated vendor code maybe does it for us?
 
 *? callInterruptHandler
 * Pure assembly gives you full control
 
 * application binary interface's part about saving registers is mainly for nested C calls
+
+Faking out prior run history for 1st run 
+
 
 
