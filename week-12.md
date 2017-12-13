@@ -18,8 +18,6 @@ could save ea along with stack pointer to process descriptor block but not reall
 
 use unsigned int* for stuff
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 recall that register to memory interactions require stw, ldw, mov and it's friends are for registers 
 
 32 bit addressable addresses require movia, 16 bit can be tricked in with r0( )
