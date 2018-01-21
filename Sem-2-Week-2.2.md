@@ -63,7 +63,7 @@ while(1){
 
 Prove kernel can handle traps vs timer interrupts,
 
-3) Asides
+# 3) Asides
 
 * sp is for local variables for a process not messages
 
